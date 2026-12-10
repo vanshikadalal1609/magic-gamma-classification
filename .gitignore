@@ -1,0 +1,11 @@
+data/*
+!data/.gitkeep
+outputs/*
+!outputs/.gitkeep
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+.DS_Store

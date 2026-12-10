@@ -50,6 +50,12 @@ src/train.py          # End-to-end ML pipeline
 requirements.txt
 ```
 
+## License
+This project is distributed under the [MIT License](LICENSE).
+
+## Automated training
+GitHub Actions is configured to install dependencies, download the UCI dataset, train all five classifiers, and publish the generated evaluation files as a workflow artifact. See the [Actions tab](../../actions) for run status and downloadable results.
+
 ## Note
 Educational project; not a production astronomy detection system. Results vary with data, split and software versions.
 

@@ -48,10 +48,21 @@ No scores are invented or hard-coded; run the project to generate results from t
 ```
 data/                 # Put magic04.data here (not committed)
 notebooks/            # Notebook walkthrough
+docs/                 # Algorithm guide, viva bank and presentation guide
+results/              # Recorded benchmark metrics and comparison chart
 outputs/              # Generated plots, metrics and model
 src/train.py          # End-to-end ML pipeline
 requirements.txt
 ```
+
+## Presentation-ready resources
+
+The repository includes materials to help explain and present the project:
+
+- [Model comparison chart](results/model_comparison.svg) — visual comparison of accuracy, F1-score and ROC-AUC using the recorded metrics.
+- [Algorithm explanations](docs/ALGORITHM_EXPLANATIONS.md) — beginner-friendly explanations of KNN, Gaussian Naive Bayes, Logistic Regression, RBF-SVM and MLP.
+- [Viva question bank](docs/VIVA_QUESTION_BANK.md) — 75 concise questions and answers, plus a 60-second project explanation.
+- [Presentation guide](docs/PRESENTATION_GUIDE.md) — suggested 8-slide structure, speaking script, and presentation checklist.
 
 ## License
 This project is distributed under the [MIT License](LICENSE).

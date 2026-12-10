@@ -31,6 +31,9 @@ python src/train.py
 Optional: `python src/train.py --data data/magic04.data --test-size 0.2 --seed 42`
 
 ## Evaluation
+
+The initial GitHub Actions training run completed successfully. On the stratified 80/20 test split (seed 42), the ANN (MLP) achieved the highest F1-score: **90.64%** (accuracy 87.49%, ROC-AUC 93.21%). See [RESULTS.md](RESULTS.md) for the complete measured comparison and caveats. The raw metrics are in [results/model_comparison.csv](results/model_comparison.csv).
+
 A stratified train/test split is used. Imputation and standardization are fitted inside each model pipeline to avoid preprocessing leakage. Metrics include accuracy, precision, recall, F1-score, ROC-AUC, classification reports and confusion matrices. Gamma (`g`) is the positive class.
 
 Generated in `outputs/`:

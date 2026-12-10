@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="680" viewBox="0 0 1120 680" role="img" aria-labelledby="title desc">
+<title id="title">MAGIC Gamma Telescope model comparison</title>
+<desc id="desc">Horizontal grouped bar chart comparing accuracy, F1-score and ROC-AUC for five classifiers using measured test split metrics.</desc>
+<rect width="1120" height="680" fill="#f8fafc"/>
+<text x="64" y="58" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#14213d">MAGIC Gamma Telescope — Model Benchmark</text>
+<text x="64" y="88" font-family="Arial,sans-serif" font-size="15" fill="#526079">Measured metrics · Stratified 80/20 test split · Random seed 42 · Gamma = positive class</text>
+<g font-family="Arial,sans-serif" font-size="13" fill="#526079">
+<text x="250" y="140">0%</text><text x="420" y="140">25%</text><text x="590" y="140">50%</text><text x="760" y="140">75%</text><text x="930" y="140">100%</text>
+</g>
+<g stroke="#d9e0ea" stroke-width="1">
+<line x1="250" y1="150" x2="250" y2="585"/><line x1="420" y1="150" x2="420" y2="585"/><line x1="590" y1="150" x2="590" y2="585"/><line x1="760" y1="150" x2="760" y2="585"/><line x1="930" y1="150" x2="930" y2="585"/>
+</g>
+<g font-family="Arial,sans-serif" font-size="17" font-weight="600" fill="#14213d">
+<text x="64" y="195">ANN (MLP)</text><text x="64" y="278">SVM (RBF)</text><text x="64" y="361">KNN</text><text x="64" y="444">Logistic Reg.</text><text x="64" y="527">Gaussian NB</text>
+</g>
+<g>
+<rect x="250" y="165" width="594.9" height="13" rx="5" fill="#3977c3"/><rect x="250" y="183" width="616.4" height="13" rx="5" fill="#169b83"/><rect x="250" y="201" width="633.0" height="13" rx="5" fill="#e3a33b"/>
+<rect x="250" y="248" width="590.6" height="13" rx="5" fill="#3977c3"/><rect x="250" y="266" width="611.5" height="13" rx="5" fill="#169b83"/><rect x="250" y="284" width="626.7" height="13" rx="5" fill="#e3a33b"/>
+<rect x="250" y="331" width="568.6" height="13" rx="5" fill="#3977c3"/><rect x="250" y="349" width="599.5" height="13" rx="5" fill="#169b83"/><rect x="250" y="367" width="597.1" height="13" rx="5" fill="#e3a33b"/>
+<rect x="250" y="414" width="529.4" height="13" rx="5" fill="#3977c3"/><rect x="250" y="432" width="562.5" height="13" rx="5" fill="#169b83"/><rect x="250" y="450" width="566.8" height="13" rx="5" fill="#e3a33b"/>
+<rect x="250" y="497" width="496.3" height="13" rx="5" fill="#3977c3"/><rect x="250" y="515" width="553.8" height="13" rx="5" fill="#169b83"/><rect x="250" y="533" width="509.2" height="13" rx="5" fill="#e3a33b"/>
+</g>
+<g font-family="Arial,sans-serif" font-size="12" fill="#334155">
+<text x="852" y="176">87.49</text><text x="874" y="194">90.64</text><text x="891" y="212">93.21</text>
+<text x="848" y="259">86.86</text><text x="869" y="277">89.93</text><text x="884" y="295">92.23</text>
+<text x="826" y="342">83.62</text><text x="857" y="360">88.17</text><text x="855" y="378">87.95</text>
+<text x="787" y="425">77.94</text><text x="820" y="443">82.73</text><text x="824" y="461">83.36</text>
+<text x="754" y="508">72.98</text><text x="811" y="526">81.44</text><text x="767" y="544">74.88</text>
+</g>
+<g font-family="Arial,sans-serif" font-size="14" fill="#334155">
+<rect x="250" y="610" width="13" height="13" rx="3" fill="#3977c3"/><text x="270" y="622">Accuracy</text>
+<rect x="390" y="610" width="13" height="13" rx="3" fill="#169b83"/><text x="410" y="622">F1-score</text>
+<rect x="520" y="610" width="13" height="13" rx="3" fill="#e3a33b"/><text x="540" y="622">ROC-AUC</text>
+<text x="64" y="655" font-size="12" fill="#64748b">Values are percentages. F1-score is the harmonic mean of precision and recall. This is a single-split benchmark, not a final generalization guarantee.</text>
+</g>
+</svg>
